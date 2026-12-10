@@ -1,0 +1,613 @@
+/* update this all to have !important before ; */
+/* DashBoard */
+@import url('https://use.fontawesome.com/releases/v7.3.1/css/all.css');
+@import url('https://use.fontawesome.com/releases/v7.3.1/css/all.css');
+@import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap');
+
+/* Pre-define font-face */
+@font-face {
+  font-family: 'Custom-fonts';
+  src: url(/fonts/MemphisRiver.ttf);
+}
+
+/* Appies all in web-browser */
+* {
+  overflow: hidden;
+  box-sizing: border-box;
+  text-transform: capitalize;
+  outline: none;
+  --webkit-line-style: none;
+  font-weight: 600;
+  resize: none;
+}
+
+/* Applies to only body */
+body {
+  font-family: 'custom-fonts', sans-serif;
+}
+
+/* Applies to all input files */
+input {
+  width: 100%;
+  font-family: './fonts/Roblox-Font-Regular.ttf', sans-serif;
+}
+
+/* Placeolder layout for linked reports */
+.manage-link-report-popup::placeholder {
+  color: white;
+  text-align: left;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+/* Pre-define veriables */
+:root {
+  ---color-1: lightblue;
+  --color-2: black;
+  --color-3: white;
+  --color-4: rgba(128, 128, 128);
+  --color-5: rgb(255, 255, 255);
+  --color-6: purple;
+  --color-7: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(255, 255, 255, 1) 15%, rgba(255, 255, 255, 1) 85%, rgba(0, 0, 0, 0.014) 100%);
+  --color-8: darkblue;
+  --color-9: rgb(236, 19, 19);
+  --color-10: blue;
+  --color-11: #cac7ff;
+  --color-12: darkred;
+  --color-13: #7777;
+  --color-14: #5555;
+  --color--15: #121213;
+  --color--16: #2196f3;
+  --pading: 14px;
+  --border-radius: 6px;
+  --border-radius2: 6px 6px 0 0;
+  --border-radius3: 0 0 6px 6px;
+  --transition: 0.3s;
+}
+
+/* scrollbar color application */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(2, 2, 2, 0);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 99, 99, 0.575);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(128, 128, 128);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(2, 2, 2, 0);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(128, 128, 128);
+
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 0, 0, 0.575);
+
+  border-radius: 10px;
+}
+
+/* Applies to all selection */
+::selection {
+  color: white;
+  background: #5372f0 !important;
+
+}
+
+/* <hr> custom layout */
+.EditTopTextline {
+  background: rgb(255, 3, 129);
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(250, 250, 250) 15%, rgba(255, 255, 255, 1) 85%, rgba(0, 0, 0, 0.014) 100%);
+  height: 0.2vh;
+  width: 100%;
+  border: none;
+  border-radius: 2vh;
+}
+
+/* Select application */
+select {
+  width: 100%;
+}
+
+/* Select application / options */
+select option {
+  background: #121213;
+  color: var(--color-3);
+  font-family: './fonts/Roblox-Font-Bold.ttf', sans-serif;
+}
+
+/* input / textare stying*/
+input,
+textarea {
+  cursor: cell;
+  text-align: left;
+  width: 100%;
+}
+
+input[type="text"]:active {
+  border: 2px solid var(--color-3);
+}
+
+/* standalone placeholder styling*/
+::placeholder {
+  color: var(--color-9);
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+/* more input / textare stying*/
+input[type="checkbox"] {
+  width: 55%;
+}
+
+input[type="number"] {
+  width: 95%;
+}
+
+form * {
+  padding: auto 0;
+}
+
+/* pre-define keyframes for closing ninimizing and expanding and may mre */
+@keyframes fadein {
+  from {
+    opacity: 0;
+    scale: 0;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes fadeout {
+  from {
+    opacity: 0;
+    scale: 0;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+/* Table stuling */
+table {
+  text-align: center;
+  text-align: center;
+}
+
+table th:hover {
+  background: #121213;
+}
+
+/* Image styling */
+image {
+  width: 55px;
+  height: 55px;
+}
+
+/* Appliying the same styling to multiple fields */
+p,
+h1,
+h2,
+h3 span em {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-family: Helvetica;
+  font-family: ""
+  ;
+
+}
+
+/* standalone span styling */
+span {
+  width: 13em;
+  height: 5em;
+}
+
+/* standalone buttonn styling */
+button {
+  color: white;
+}
+
+#align-cotent, .align-cotent
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+/* minimize content */
+
+/* Main content starts here */
+.minimize
+{
+  position: absolute;
+  top: 0;
+  right: 5%;
+  display: grid;
+  place-items: center;
+  color: white;
+  border: none;
+  text-align: center;
+  height: 32px;
+  width: 50px;
+  padding: 0;
+  background: transparent;
+  font-size: 18px;
+  line-height: 1;
+  transition: background-color 0.2s ease;
+}
+
+.minimize:hover
+{
+  color: white;
+  background: #3a3b3c !important;
+  cursor: pointer;
+}
+
+/*  */
+
+/* close-album-project */
+.close-album-project
+{
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  color: white;
+  border: none;
+  text-align: center;
+  height: 32px;
+  width: 50px;
+  padding: 0;
+  background: transparent;
+  font-size: 18px;
+  line-height: 1;
+  transition: background-color 0.2s ease;
+}
+
+.close-album-project:hover
+{
+  border: 5px solid white;
+  background: crimson !important;
+  cursor: pointer;
+}
+
+/* Applies styling to web oage text  */
+.TopTextBar
+{
+  position: absolute;
+  margin: 0;
+  padding: 1% 7% 1% 3.5%;
+  padding-top: 0.8%;
+  padding-bottom: 0.8%;
+  left: 25px;
+  font-weight: bolder;
+  color: white;
+  --weblit-user-select:none;
+  background: transparent;
+  width: fit-content;
+}
+
+.TopTextBar:hover 
+{
+  width: fit-content;
+}
+
+/* custom Naivgation on the left side */
+#Leftdashboard
+{
+  position: absolute;
+  margin: 0;
+  margin-top: 2%;
+  width: 20%;
+  height: 100%;
+  background: #242526;
+  overflow-y: auto;
+}
+
+#Leftdashboard.active::before
+{
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -20px;
+  width: 2px;
+  height: 100%;
+  background: #2196f3;
+  opacity: 0;
+  transition: all 2a ease-in-out;
+}
+
+#Leftdashboard.active,
+#Leftdashboard:hover
+{
+  color: lightblue;
+}
+
+#Leftdashboard.active::before
+{
+  opacity: 1;
+}
+
+/* leftbuttons layout*/
+#leftbuttons
+{
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  align-items: center;
+  gap: 8px;
+  outline: none;
+  margin: 0 3% 17%;
+  text-align: left;
+  font-size: large;
+  font-weight: bolder;
+  padding: 0.5%;
+  width: auto;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  color: #ccc;
+  transition: 2s ease-in-out;
+}
+
+#leftbuttons:hover
+{
+  cursor: cell;
+  transition: 2s ease-in-out;
+  background: darkblue !important;
+}
+
+#leftbuttons.active,
+#Leftdashboard .active
+{
+  color: white;
+  background: #313233;
+}
+
+#leftbuttons i
+{
+  width: 28px;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* rightpanel */
+
+.rightpanel
+{
+  position: absolute;
+  right: 0;
+  padding: 2.2% 0%;
+  width: 73%;
+  height: 93%;
+  color: white;
+}
+
+.rightdashboard {
+  width: 100%;
+  height: 100%;
+  padding: 0 2.5%;
+  overflow-y: auto;
+}
+
+.dashoard-header
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.dashboard-label
+{
+  margin: 0 0 4px;
+  color: #aaa !important;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.dashboard-header h1 
+{
+  margin: 0;
+  color: white;
+  font-size: 33px; 
+}
+
+.dashboard-action-content
+{
+  margin: 15.5px;
+    border-radius: 25px;
+    border: 17px solid #5555;
+    background: #555;
+    color: white;
+    position: absolute;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 26em;
+    height: 26em;
+    top: calc(50% - -3em);
+    left: calc(50% - 20em);
+}
+
+.dashboard-action
+{
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 10px 18px;
+  background: #313233;
+  cursor: pointer;
+}
+
+.close-action-content, .I-chose-you
+{
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 10px 18px;
+  background: #313233;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 5%;
+}
+
+.release-grid
+{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap:15px;
+  overflow-y: auto;
+}
+
+.release-card
+{
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #3a3b3c;
+  border-radius: 15px;
+  background: #2f3133;
+  transition: 0.25s ease;
+}
+
+.release-card:hover
+{
+  transform: translateY(-5px);
+  border-color: #777;
+}
+
+.release-card img
+{
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.release-details
+{
+  padding: 18px;
+}
+
+.release-details p,
+.release-details h2
+{
+  margin: 0;
+}
+
+.release-details h2
+{
+  margin-top: 8px;
+  font-size: 20px;
+}
+
+/* Tempary button applications */
+.Toggle-button-mini-popup
+{
+  width: 100%;
+  height: 100%;
+  background: #2f3133;
+}
+
+.Toggle-button-mini-popup
+{
+  background: #5372f0;
+  width: 200px;
+  height: 100px;
+  border-radius: 220px;
+  cursor: cell;
+  position: relative;
+  transition: 0.5s;
+}
+
+/* Didplays clickable button to show closed  web page*/
+.show-mini-popup {
+  background: #5372f0;
+  width: 200px;
+  height: 100px;
+  border-radius: 120px;
+  cursor: cell;
+  position: relative;
+  transition: 0.5s;
+}
+
+.show-mini-popup::before
+{
+  position: absolute;
+  background: #a20be2;
+  border-radius: 100px;
+  margin: 5px;
+  transition: 0.5s;
+}
+
+.show-mini-popup:hover
+{
+  cursor: cell;
+  transition: 2s ease-in;
+  color:crimson
+}
+
+/* Aded link styling for a tag*/
+.albumlink a:hover{
+  color: #2196f3;
+  text-decoration: none;
+  text-decoration: underline;
+  font-style: normal;
+}
+
+.albumlink a:visited
+{
+  color: red;
+  background: black;
+
+}
+
+.albumlink a:active
+{
+  color: green;
+  background: #121213;
+}
+
+.albumlink a:focus
+{
+  color: white;
+  background-color: #242526;
+  text-decoration: underline;
+  font-style: normal;
+}
+
+#footer
+{
+  background:transparent;
+  border:5px solid #7777;
+  margin-top:5%;
+  width:fit-content;
+}
+
+#footer article img
+{
+  width:100%;
+  height:75%;
+}
